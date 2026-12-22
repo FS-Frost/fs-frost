@@ -2,7 +2,7 @@
 
 # Eduardo Hinojosa
 
-**Desarrollador Full Stack · DevOps · Entusiasta de la IA · Traductor**
+**Ingeniero de Software (Full Stack) · DevOps · IA · Traductor**
 
 [English](https://github.com/FS-Frost) · **Español**
 
@@ -16,10 +16,12 @@
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/eduardo-alberto-hinojosa-segovia-68343185)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:eduardo.hinojosa.segovia@gmail.com)
+[![Portafolio](https://img.shields.io/badge/Portafolio-fs--frost.github.io-2563EB?style=flat&logo=githubpages&logoColor=white)](https://fs-frost.github.io/)
+[![CV](https://img.shields.io/badge/CV-PDF-555555?style=flat&logo=readdotcv&logoColor=white)](https://fs-frost.github.io/cv.pdf)
 
 </div>
 
-Desarrollador full stack y traductor. Construyo herramientas web, utilidades que corren en el navegador y software de automatización en varios stacks (Go, TypeScript, C#/.NET, PHP). Me interesa aplicar la IA a herramientas prácticas, las prácticas DevOps para agilizar la entrega de software y las herramientas para traducción de subtítulos y aprendizaje de idiomas.
+Ingeniero de software y traductor con más de 10 años de experiencia. En mi trabajo desarrollo productos educativos usados por más de 2400 colegios en Chile, con Go, Svelte y Google Cloud. Por mi cuenta construyo herramientas web, utilidades que corren en el navegador y software de automatización en varios stacks (Go, TypeScript, C#/.NET, PHP). Me interesa aplicar la IA a herramientas prácticas, las prácticas DevOps para agilizar la entrega de software y las herramientas para traducción de subtítulos y aprendizaje de idiomas.
 
 <div align="center">
 
@@ -57,12 +59,14 @@ claude plugin install skills@skills
 | **Conversores** | [Excel ↔ JSON](https://fs-frost.github.io/excel2json) | Convierte y edita Excel, CSV y JSON en el navegador: varias hojas, grilla editable, PWA sin conexión. | ![Svelte][svelte] |
 |  | [JSON → OpenAPI](https://fs-frost.github.io/json2openapi) | Convierte muestras JSON en esquemas OpenAPI 3.1, interfaces TypeScript o Zod, directo en el navegador. | ![Svelte][svelte] |
 |  | [OpenAPI → Go](https://github.com/FS-Frost/openapi2go) | CLI para generar código Go a partir de especificaciones OpenAPI. | ![Go][go] |
-| **Imágenes** | [Detector de QR](https://fs-frost.github.io/qr-detector) | Escanea códigos QR y de barras desde la cámara o imágenes. Funciona sin conexión; nada sale de tu equipo. | ![Svelte][svelte] |
+| **Imágenes** | [Vision](https://fs-frost.github.io/vision) | Escáner 3D de habitaciones en el navegador: construye una malla con color real desde la cámara del teléfono (WebXR + WebGPU) y la exporta a .glb. | ![JavaScript][javascript] |
+|  | [Detector de QR](https://fs-frost.github.io/qr-detector) | Escanea códigos QR y de barras desde la cámara o imágenes. Funciona sin conexión; nada sale de tu equipo. | ![Svelte][svelte] |
 |  | [Wallpaper Remixer](https://github.com/FS-Frost/wallpaper-remixer) | CLI para remezclar y sincronizar fondos de pantalla del escritorio y el navegador. | ![Go][go] |
 |  | [Imagen → RGBA](https://github.com/FS-Frost/img2rgba) | Convierte imágenes a datos RGBA planos. | ![TypeScript][typescript] |
 | **Texto plano** | [Quitar saltos de línea](https://fs-frost.github.io/mai-tools/?page=text.removeBreakLines) | Convierte los saltos de línea en espacios para aplanar cualquier bloque de texto. | ![Svelte][svelte] |
 |  | [Quitar duplicados](https://fs-frost.github.io/mai-tools/?page=text.removeDuplicates) | Elimina entradas duplicadas de una lista separada por comas. | ![Svelte][svelte] |
 | **Productividad** | [Mai Docs](https://fs-frost.github.io/mai-docs) | Documentos, hojas de cálculo y presentaciones que funcionan sin conexión, directo en el navegador (PWA). Abre y guarda docx, xlsx y pptx. | ![Svelte][svelte] |
+|  | [Pidief](https://fs-frost.github.io/pidief) | Herramientas PDF gratuitas que corren en tu navegador: unir, separar, comprimir, convertir a Word y firmar. Los archivos nunca salen de tu dispositivo. | ![Svelte][svelte] |
 | **SQL** | [SQL Playground](https://fs-frost.github.io/sql-playground) | Ejecuta consultas SQL sobre SQLite compilado a WASM, directo en el navegador. Instalable como PWA. | ![Svelte][svelte] |
 | **Traducción** | [Asu Web](https://fs-frost.github.io/asu-web) | Herramientas para automatizar el procesamiento de subtítulos SubStation Alpha (SSA/ASS), en lote y en el navegador. | ![Svelte][svelte] |
 |  | [Asu CLI](https://github.com/FS-Frost/asu-cli) | CLI en español para el trabajo de fansub: scripts AviSynth, verificación de fuentes, unión y reescalado de ASS, encode final del episodio y comparación A/B de x264. | ![TypeScript][typescript] ![Bun][bun] |
