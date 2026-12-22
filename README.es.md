@@ -62,7 +62,6 @@ claude plugin install skills@skills
 | **Imágenes** | [Vision](https://fs-frost.github.io/vision) | Escáner 3D de habitaciones en el navegador: construye una malla con color real desde la cámara del teléfono (WebXR + WebGPU) y la exporta a .glb. | ![JavaScript][javascript] |
 |  | [Detector de QR](https://fs-frost.github.io/qr-detector) | Escanea códigos QR y de barras desde la cámara o imágenes. Funciona sin conexión; nada sale de tu equipo. | ![Svelte][svelte] |
 |  | [Wallpaper Remixer](https://github.com/FS-Frost/wallpaper-remixer) | CLI para remezclar y sincronizar fondos de pantalla del escritorio y el navegador. | ![Go][go] |
-|  | [Imagen → RGBA](https://github.com/FS-Frost/img2rgba) | Convierte imágenes a datos RGBA planos. | ![TypeScript][typescript] |
 | **Texto plano** | [Quitar saltos de línea](https://fs-frost.github.io/mai-tools/?page=text.removeBreakLines) | Convierte los saltos de línea en espacios para aplanar cualquier bloque de texto. | ![Svelte][svelte] |
 |  | [Quitar duplicados](https://fs-frost.github.io/mai-tools/?page=text.removeDuplicates) | Elimina entradas duplicadas de una lista separada por comas. | ![Svelte][svelte] |
 | **Productividad** | [Mai Docs](https://fs-frost.github.io/mai-docs) | Documentos, hojas de cálculo y presentaciones que funcionan sin conexión, directo en el navegador (PWA). Abre y guarda docx, xlsx y pptx. | ![Svelte][svelte] |

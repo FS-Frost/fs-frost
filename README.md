@@ -62,7 +62,6 @@ claude plugin install skills@skills
 | **Images** | [Vision](https://fs-frost.github.io/vision) | 3D room scanner in the browser: builds a full-color mesh from your phone camera (WebXR + WebGPU) and exports it to .glb. | ![JavaScript][javascript] |
 |  | [QR Detector](https://fs-frost.github.io/qr-detector) | Scan QR codes and barcodes from your camera or images. Works offline; nothing leaves your device. | ![Svelte][svelte] |
 |  | [Wallpaper Remixer](https://github.com/FS-Frost/wallpaper-remixer) | CLI tool to remix and sync desktop and browser wallpapers. | ![Go][go] |
-|  | [Image → RGBA](https://github.com/FS-Frost/img2rgba) | Convert images to plain RGBA data. | ![TypeScript][typescript] |
 | **Plain text** | [Remove Break Lines](https://fs-frost.github.io/mai-tools/?page=text.removeBreakLines) | Collapse line breaks into spaces to flatten any text block. | ![Svelte][svelte] |
 |  | [Remove Duplicates](https://fs-frost.github.io/mai-tools/?page=text.removeDuplicates) | Strip duplicate entries from a comma-separated list. | ![Svelte][svelte] |
 | **Productivity** | [Mai Docs](https://fs-frost.github.io/mai-docs) | Documents, spreadsheets and presentations that work offline, right in your browser (PWA). Opens and saves docx, xlsx and pptx. | ![Svelte][svelte] |
