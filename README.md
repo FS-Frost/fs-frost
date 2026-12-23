@@ -52,11 +52,11 @@ claude plugin install skills@skills
 | Project | Description | Stack |
 | --- | --- | --- |
 | [Mai Docs](https://fs-frost.github.io/mai-docs) | Documents, spreadsheets and presentations that work offline, right in your browser (PWA). Opens and saves docx, xlsx and pptx. | ![Svelte][svelte] |
-| [Vision](https://fs-frost.github.io/vision) | 3D room scanner in the browser: builds a full-color mesh from your phone camera (WebXR + WebGPU) and exports it to .glb. | ![JavaScript][javascript] |
 | [Sensei](https://fs-frost.github.io/sensei) | Learn to read Japanese from Spanish: SRS, dictionary and Gemini tutor, all in the browser. | ![Svelte][svelte] ![Gemini][gemini] |
 | [Browser Local AI Chat](https://fs-frost.github.io/mai-chat) | Chat with AI models running fully in your browser with WebGPU, no server required. | ![Svelte][svelte] |
 | [Pidief](https://fs-frost.github.io/pidief) | Free PDF tools that run in your browser: merge, split, compress, convert to Word and sign. Files never leave your device. | ![Svelte][svelte] |
-| [Asu Web](https://fs-frost.github.io/asu-web) | Tools to automate SubStation Alpha (SSA/ASS) subtitle processing, in batch and in the browser. | ![Svelte][svelte] |
+| [SQL Playground](https://fs-frost.github.io/sql-playground) | Run SQL queries on SQLite compiled to WASM, right in the browser. Installable as a PWA. | ![Svelte][svelte] |
+| [QR Detector](https://fs-frost.github.io/qr-detector) | Scan QR codes and barcodes from your camera or images. Works offline; nothing leaves your device. | ![Svelte][svelte] |
 
 ### All projects
 
