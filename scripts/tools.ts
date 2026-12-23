@@ -18,6 +18,8 @@ export type Tool = {
     /** GitHub repo name under FS-Frost; absent for tools that live inside mai-tools. */
     repo?: string;
     topics?: string[];
+    /** Rank in the profile's Featured section (1 = first); absent = not featured. */
+    featured?: number;
 };
 
 /** Loads tools.json from a URL or a local path (e.g. ../mai-tools/static/tools.json). */

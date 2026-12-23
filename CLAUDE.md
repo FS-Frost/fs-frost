@@ -17,7 +17,8 @@ The project list lives in the **mai-tools** repo at `static/tools.json`, publish
 
 - To add, remove or edit a project: change `tools.json` in mai-tools, not this README.
 - Never hand-edit the region between the `tools:` markers; it is overwritten.
-- One single table (Category | Project | Description | Stack) so every row shares column widths: GitHub sizes each table to its content, so separate tables per category looked uneven. Rows are grouped by `category` in order of first appearance in `tools.json`, with the category shown only on the group's first row, using the `en`/`es` text per file.
+- Featured first: tools with a numeric `featured` in `tools.json` (1 = first) get their own table (Project | Description | Stack) under `### Featured` / `### Destacados` (subheadings of the hand-written `## Projects`), sorted by that number; the section is omitted when no tool has it. Featured tools still appear in the full table.
+- Full list: one single table (Category | Project | Description | Stack) under `### All projects` / `### Todos los proyectos` (only when there is a Featured section), so every row shares column widths: GitHub sizes each table to its content, so separate tables per category looked uneven. Rows are grouped by `category` in order of first appearance in `tools.json`, with the category shown only on the group's first row, using the `en`/`es` text per file.
 - Spanish category labels in the script must match the `es` dictionary in mai-tools' `src/lib/text.ts`. A new category without a label shows its raw `tools.json` name.
 - Stack badges come from the `badges` map in the script. A stack missing there gets a plain grey badge; add it to the map (same colors as `stackColors` in mai-tools' `Home.svelte`).
 
